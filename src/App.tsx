@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { G } from './styles/theme';
 import { UploadScreen } from './screens/UploadScreen';
 import { QuestionsScreen } from './screens/QuestionsScreen';

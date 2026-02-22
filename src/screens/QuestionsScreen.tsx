@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { G } from '../styles/theme';
-import { SAMPLE_QUESTIONS, Question } from '../data/questions';
+import { SAMPLE_QUESTIONS } from '../data/questions';
 import { HARDCODED_ANSWERS, Answers } from '../data/answers';
 import { Tag } from '../components/Tag';
 import { ProgressBar } from '../components/ProgressBar';
@@ -338,8 +338,8 @@ export const QuestionsScreen: React.FC<QuestionsScreenProps> = ({ onNext }) => {
                   selectedQuestion.status === 'matched'
                     ? 'green'
                     : selectedQuestion.status === 'partial'
-                    ? 'gold'
-                    : 'red'
+                      ? 'gold'
+                      : 'red'
                 }
               >
                 {selectedQuestion.status.toUpperCase()}
